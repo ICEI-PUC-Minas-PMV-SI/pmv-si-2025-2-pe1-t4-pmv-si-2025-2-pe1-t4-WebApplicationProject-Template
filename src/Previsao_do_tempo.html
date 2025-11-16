@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Previsão do tempo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a href="escolha_onde_jogar.html">
+        <img src="logo-oficial.png" alt="Logo-Social-Tennis" class="logo-img" />
+      </a>      
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+      <!-- Ícone hambúrguer -->
+      <label for="menu-toggle" class="menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <div class="overlay"></div>
+
+      <!-- Menu lateral -->
+      <nav class="menu-lateral">
+        <div class="menu-header">
+          <h2>Menu</h2>
+          <label for="menu-toggle" class="fechar">×</label>
+        </div>
+
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="escolha_onde_jogar.html">Escolha onde jogar</a></li>
+          <li><a href="meusagendamentos.html">Agenda</a></li>
+          <li><a href="Previsao_do_tempo.html">Previsão do tempo</a></li>
+          <li><a href="meuperfil.html">Meu Perfil</a></li>
+          <li><a href="cadastro.html">Cadastre-se</a></li>
+          <li><a href="login.html">Entrar</a></li>
+          <li><a href="home.html">Sair</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="main-oficial">
+        <h2>Clima para o dia:</h2>
+    
+        <div class="inputs">
+          <input type="text" placeholder="Dia">
+          <input type="text" placeholder="Mês">
+          <input type="text" placeholder="Ano">
+            <p class="ordem">Às</p>
+          <input type="text" placeholder="Horário">
+        </div>
+    
+        <div class="card-clima">
+          <p class="local">Cidade, Estado</p>
+          <div class="icone-sol">☀️</div>
+          <h3 class="temp">25°C</h3>
+          <p class="descricao">Sol</p>
+        </div>
+         <a href="escolha_onde_jogar.html">
+        <button class="btn-jogar">Escolha onde Jogar</button>
+        </a>
+      </section>
+    
+      <footer>
+        <p>© Todos os Direitos Reservados - Social Tennis - 2025</p>
+      </footer>
+    </main>
+  </body>
+</html>
