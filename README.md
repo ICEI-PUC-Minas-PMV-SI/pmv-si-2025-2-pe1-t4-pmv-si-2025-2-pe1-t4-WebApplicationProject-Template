@@ -1,4 +1,6 @@
-# Título do Projeto
+<div align="justify">
+
+# Social Tennis
 
 `CURSO: Sistemas de Informação`
 
@@ -6,20 +8,19 @@
 
 `SEMESTRE: 1º`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O “Social Tennis” tem como propósito ser uma aplicação web focada em praticantes de tênis de baixa renda no Brasil, que buscam uma quadra, com preço acessível ou gratuita, mais próxima de sua região em que possam praticar o esporte e se socializar. Por meio de uma interface baseada nas 10 heurísticas de Jakob Nielsen, utilizadas como boas práticas no mercado, os usuários poderão visualizar quadras próximas, obter informações sobre disponibilidade, filtrar valores e gratuidades e até mesmo verificar a previsão do tempo. 
+
+Acesso: https://socialtennis.onrender.com
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-
+* Luana Cristina Eleuterio;
+* Rodrigo Luiz de Lima Ferreira;
+* Victor Augusto Lobatto da Mata.
 
 ## Orientador
 
-* Nome completo do professor 1
+* Marco Rodrigo Costa.
 
 # Planejamento
 
@@ -33,8 +34,9 @@ Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo de
 
 # Código
 
-<li><a href="src/README.md"> Código Fonte</a></li>
+<li><a href="src"> Código Fonte</a></li>
 
 # Apresentação
 
 <li><a href="presentation/README.md"> Apresentação da solução</a></li>
+</div>

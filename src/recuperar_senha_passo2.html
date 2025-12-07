@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirmar Redefinição de Senha - SocialTennis</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+  <link rel="stylesheet" href="styles/forms.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <a href="escolha_onde_jogar.html">
+      <img src="styles/logo-oficial.png" alt="Logo-Social-Tennis" class="logo-img" />
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+    <!-- Ícone hambúrguer -->
+    <label for="menu-toggle" class="menu-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <div class="overlay"></div>
+
+    <!-- Menu lateral -->
+    <nav class="menu-lateral">
+      <div class="menu-header">
+        <h2>Menu</h2>
+        <label for="menu-toggle" class="fechar">×</label>
+      </div>
+
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cadastro.html">Cadastre-se</a></li>
+        <li><a href="login.html">Sair</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="main-oficial">
+        <div class="box">
+            <h2>Confirme a redefinição de senha</h2>
+            <p>Digite a sua nova senha e confirme-a abaixo.</p>
+            <input type="password" placeholder="Digite sua nova senha">
+            <input type="password" placeholder="Digite novamente sua nova senha">
+            <button class="padraoButton">Confirmar</button>
+        </div>
+    </section>
+    <footer>
+      <p>© Todos os Direitos Reservados - Social Tennis - 2025</p>
+    </footer>
+  </main>
+  <script src="js/recuperar_senha_passo2.js"></script>
+</body>
+
+</html>

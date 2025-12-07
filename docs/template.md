@@ -1,8 +1,15 @@
+<div align="justify">
+
 # Template padrão do site
 
-Layout padrão do site (HTML e CSS) que será utilizado em todas as páginas com a definição de identidade visual, aspectos de responsividade e iconografia.
+### Página "Home":
+![Mockup Homepage](img/mockup_homepage_socialtennis.png)
 
-Explique as guias de estilo utilizadas no seu projeto.
+### Página "Escolha onde jogar" (referente ao tenista):
+![Mockup Tenista](img/mockup_tenista_escolha_onde_jogar.png)
+
+### Página "Adicionar quadra" (referente ao gerente de quadra):
+![Mockup Gerente de Quadra](img/mockup_gerente_adicionar_quadra.png)
 
 ## Design
 
@@ -11,26 +18,22 @@ Detalhe os layouts que serão utilizados. Apresente onde será colocado o logo d
 
 ## Cores
 
-Apresente a paleta de cores que será utilizada. Uma ferramenta interessante para a criação de palestas de cores é o *Adobe Color* ([https://color.adobe.com/pt/create/color-wheel](https://color.adobe.com/pt/create/color-wheel)).
+As seguintes cores abaixo foram escolhidas para remeter as quadras de tênis:
 
+![Paleta de Cores](img/paletas_de_cores.png)
 
 ## Tipografia
 
-Apresente as fontes que serão utilizadas e sua função no site. As principais funções são: Título de página, Título de Seção, Rótulos de componentes e Corpo de Texto.
+A escolha da fonte "Nunito" foi com o objetivo de trazer modernidade e facilidade na leitura.
+
+![Tipografia](img/nunito_font.png)
 
 
 ## Iconografia
 
-Defina os ícones que serão utilizados e suas respectivas funções.
+A logo abaixo foi a escolhida por compor raquetes e bola de tênis que remetem a esse esporte e o ícone que traz a ideia de localização das quadras dentro da aplicação.
 
-Apresente os estilos CSS criados para cada um dos elementos apresentados.
-Outras seções podem ser adicionadas neste documento para apresentar padrões de componentes, de menus, etc.
+![logo oficial](/src/styles/logo-oficial.png)
 
 
-> **Links Úteis**:
->
-> -  [Como criar um guia de estilo de design da Web](https://edrodrigues.com.br/blog/como-criar-um-guia-de-estilo-de-design-da-web/#)
-> - [CSS Website Layout (W3Schools)](https://www.w3schools.com/css/css_website_layout.asp)
-> - [Website Page Layouts](http://www.cellbiol.com/bioinformatics_web_development/chapter-3-your-first-web-page-learning-html-and-css/website-page-layouts/)
-> - [Perfect Liquid Layout](https://matthewjamestaylor.com/perfect-liquid-layouts)
-> - [How and Why Icons Improve Your Web Design](https://usabilla.com/blog/how-and-why-icons-improve-you-web-design/)
+</div>
