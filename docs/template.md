@@ -1,4 +1,6 @@
-# Template padrão do site
+<div align="justify">
+
+## Template padrão do site
 
 Layout padrão do site (HTML e CSS) que será utilizado em todas as páginas com a definição de identidade visual, aspectos de responsividade e iconografia.
 
@@ -11,15 +13,16 @@ Detalhe os layouts que serão utilizados. Apresente onde será colocado o logo d
 
 ## Cores
 
-Apresente a paleta de cores que será utilizada. Uma ferramenta interessante para a criação de palestas de cores é o *Adobe Color* ([https://color.adobe.com/pt/create/color-wheel](https://color.adobe.com/pt/create/color-wheel)).
-
+![Paleta de Cores](img/paleta_de_cores.png)
 
 ## Tipografia
 
-Apresente as fontes que serão utilizadas e sua função no site. As principais funções são: Título de página, Título de Seção, Rótulos de componentes e Corpo de Texto.
+![Tipografia](img/nunito_font.png)
 
 
 ## Iconografia
+
+![logo oficial](/src/styles/logo-oficial.png)
 
 Defina os ícones que serão utilizados e suas respectivas funções.
 
@@ -34,3 +37,4 @@ Outras seções podem ser adicionadas neste documento para apresentar padrões d
 > - [Website Page Layouts](http://www.cellbiol.com/bioinformatics_web_development/chapter-3-your-first-web-page-learning-html-and-css/website-page-layouts/)
 > - [Perfect Liquid Layout](https://matthewjamestaylor.com/perfect-liquid-layouts)
 > - [How and Why Icons Improve Your Web Design](https://usabilla.com/blog/how-and-why-icons-improve-you-web-design/)
+</div>
